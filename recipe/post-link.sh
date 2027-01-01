@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# Copyright 2022, Ramona Optics Inc.
+# Copyright 2022-2027, Ramona Optics Inc.
 #
 # Redistribution and use in source and binary forms, with or without
 # modification, are permitted provided that the following conditions are met:
